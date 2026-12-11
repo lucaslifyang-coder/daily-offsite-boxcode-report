@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.xlsx
+*.xls
+*.csv
+异地箱码分析输出/
